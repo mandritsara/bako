@@ -1,0 +1,103 @@
+# Learning Malagasy and Tsimihety with Bako
+
+> Free lessons in Malagasy (the national language of Madagascar) and Tsimihety (the dialect spoken around Mandritsara, northern Madagascar), written in UK English for English-speaking learners, especially newcomers working in Mandritsara. Taught by Bako, a native Malagasy speaker who works at the Hôpitaly Vaovao Mahafaly in Mandritsara and has taught Malagasy and Tsimihety to missionaries there since 2008.
+
+Most lessons are web pages with native-speaker audio and a matching PDF. In the lessons, red marks Tsimihety and blue marks Official Malagasy. Everything is free; there are no accounts.
+
+## Start here
+
+- [Introductory Lessons](https://bako.blog/introduction.html): greetings, goodbyes, useful expressions and everyday situations for absolute beginners
+- [Grammar Lesson 1: Forming sentences](https://bako.blog/grammar/grammar1formingsentences.html): the first step of the grammar track
+
+## Main sections
+
+- [Grammar Lessons](https://bako.blog/grammar.html): step-by-step grammar, from sentences and verbs to pronouns, comparisons, adverbial phrases and the passive voice
+- [Thematic Lessons](https://bako.blog/themes.html): vocabulary and phrases by topic (family, house, weather, kitchen, jobs, clothes, body, food, animals, time, directions, school, chores, daily routine, transport, everyday phrases)
+- [Practice Quizzes](https://bako.blog/quiz.html): numbers, colours and market foods
+- [Video Lessons](https://bako.blog/videos.html): short vocabulary videos
+- [Lesson Downloads](https://bako.blog/downloads.html): every lesson as a PDF
+
+## AI tutors
+
+- [Bako's Tsimihety tutor](https://bako.blog/bako-chat.html): practise Malagasy and the Tsimihety dialect with an AI tutor trained on Bako's lessons
+- [Official Malagasy tutor](https://bako.blog/malagasy-chat.html): practise standard Malagasy with an AI tutor
+
+## About
+
+- [About Bako](https://bako.blog/about.html)
+- [About the website](https://bako.blog/aboutweb.html)
+- [Contact](https://bako.blog/contact.html)
+
+## Lessons
+
+### Introductory Lessons
+
+- [Lesson 1a - GREETINGS + (Pronouns and Question Words)](https://bako.blog/introduction/introlesson1agreetings.html)
+- [Lesson 1b - GOODBYE + (Days, Weeks and Months)](https://bako.blog/introduction/introlesson1bgoodbye.html)
+- [Lesson 2 - USEFUL EXPRESSIONS + (Malagasy Hospitality)](https://bako.blog/introduction/introlesson2usefulexpressions.html)
+- [Lesson 3 - INTRODUCING YOURSELF + (Basic Grammar Rules)](https://bako.blog/introduction/introlesson3introducingyourself.html)
+- [Lesson 4 - GOING TO THE MARKET + (Numbers, Money and Groceries)](https://bako.blog/introduction/introlesson4goingtothemarket.html)
+- [Lesson 1-4 REVIEW EXERCISES + (Answers)](https://bako.blog/introduction/introlessons1-4reviewexercises.html)
+- [Lesson 5 - GOING TO CHURCH + (Ordinal Numbers)](https://bako.blog/introduction/introlesson5goingtochurch.html)
+- [Lesson 6 - VISITING A VILLAGE + (Adjectives)](https://bako.blog/introduction/introlesson6visitingavillage.html)
+
+### Grammar Lessons
+
+- [Lesson 1 - FORMING SENTENCES](https://bako.blog/grammar/grammar1formingsentences.html)
+- [Lesson 2 - PHRASES WITH VERBS](https://bako.blog/grammar/grammar2phraseswithverbs.html)
+- [Lesson 3 - INTRANSITIVE VERBS](https://bako.blog/grammar/grammar3intransitiveverbs.html)
+- [Lesson 4a - TRANSITIVE VERBS (I)](https://bako.blog/grammar/grammar4atransitiveverbs.html)
+- [Lesson 4b - TRANSITIVE VERBS (II)](https://bako.blog/grammar/grammar4btransitiveverbs2.html)
+- [Lesson 5 - ADVERBS AND COMMON AUXILIARY VERBS](https://bako.blog/grammar/grammar5adverbsandcommonauxiliaryverbs.html)
+- [Lesson 6a - Using "Amin’ny" for Instrumental Complements](https://bako.blog/grammar/grammar6aamin'ny.html)
+- [Lesson 6b - Using "Amin’ny" and "Tamin’ny" in Malagasy](https://bako.blog/grammar/grammar6bamin'ny.html)
+- [Lesson 7 - OPPOSITES](https://bako.blog/grammar/grammar7opposites.html)
+- [Lesson 8 - DEMONSTRATIVE WORDS](https://bako.blog/grammar/grammar8demonstrativewords.html)
+- [Lesson 9a - COMPARISONS (I)](https://bako.blog/grammar/grammar9acomparisons.html)
+- [Lesson 9b - COMPARISONS (II)](https://bako.blog/grammar/grammar9bcomparisons2.html)
+- [Lesson 9d - COMPARISONS (III)](https://bako.blog/grammar/grammar9dcomparisons3.html)
+- [Lesson 10 - INDIRECT OBJECT](https://bako.blog/grammar/grammar10indirectobject.html)
+- [Lesson 11a - CONJUNCTIONS](https://bako.blog/grammar/grammar11aconjunctions.html)
+- [Lesson 11b - CONJUNCTIONS (continued)](https://bako.blog/grammar/grammar11bconjunctions2.html)
+- [Lesson 12 - INDIRECT PERSONAL PRONOUNS](https://bako.blog/grammar/grammar12indirectpersonalpronouns.html)
+- [Lesson 13a - POSSESSIVE ADJECTIVES](https://bako.blog/grammar/grammar13apossessiveadjectives.html)
+- [Lesson 13b - POSSESSIVE ADJECTIVES QUESTIONS](https://bako.blog/grammar/grammar13bpossessiveadjectivesquestions.html)
+- [Lesson 13d - POSSESSIVE PRONOUNS](https://bako.blog/grammar/grammar13dpossessivepronouns.html)
+- [Lesson 14a - ADVERBIAL PHRASE OF PLACE](https://bako.blog/grammar/grammar14aadverbialphraseofplace.html)
+- [Lesson 14b - ADVERBIAL PHRASE OF PLACE (continued)](https://bako.blog/grammar/grammar14badverbialphraseofplace2.html)
+- [Lesson 14d - ADVERBIAL PHRASE OF PLACE (continued 2)](https://bako.blog/grammar/grammar14dadverbialphraseofplace2.html)
+- [Lesson 15a - ADVERBIAL PHRASE OF TIME](https://bako.blog/grammar/grammar15aadverbialphraseoftime.html)
+- [Lesson 15b - ADVERBIAL PHRASE OF TIME (continued)](https://bako.blog/grammar/grammar15badverbialphraseoftime2.html)
+- [Lesson 15d - ADVERBIAL PHRASE OF TIME (continued 2)](https://bako.blog/grammar/grammar15dadverbialphraseoftime3.html)
+- [Lesson 16a - THE PASSIVE VOICE](https://bako.blog/grammar/grammar16apassivevoice.html)
+- [Lesson 16b - THE PASSIVE VOICE (continued)](https://bako.blog/grammar/grammar16bpassivevoice2.html)
+- [Lesson 16d - THE PASSIVE VOICE (continued 2)](https://bako.blog/grammar/grammar16dpassivevoice3.html)
+
+### Thematic Lessons
+
+- [Lesson 1 - FAMILY TREE](https://bako.blog/theme/theme1family.html)
+- [Lesson 2 - THE HOUSE](https://bako.blog/theme/theme%202%20the%20house.html)
+- [Lesson 3 - WEATHER AND CLIMATE](https://bako.blog/theme/theme%203%20weather%20and%20climate.html)
+- [Lesson 4 - IN THE KITCHEN](https://bako.blog/theme/theme4inthekitchen.html)
+- [Lesson 5 - JOBS](https://bako.blog/theme/theme5jobs.html)
+- [Lesson 6 - CLOTHING AND COLOURS](https://bako.blog/theme/theme6clothingandcolours.html)
+- [Lesson 7a - PARTS OF THE BODY](https://bako.blog/theme/theme7apartsofthebody.html)
+- [Lesson 7b - PARTS OF THE BODY - DISEASES](https://bako.blog/theme/theme7bpartsofthebodydiseases.html)
+- [Lesson 8a - FRUITS AND VEGETABLES](https://bako.blog/theme/theme8afruitsandvegetables.html)
+- [Lesson 8b - VEGETABLES AND SPICES](https://bako.blog/theme/theme8bvegetablesandspices.html)
+- [Lesson 9 - ANIMALS](https://bako.blog/theme/theme9animals.html)
+- [Lesson 10 - TELLING THE TIME](https://bako.blog/theme/theme10tellingthetime.html)
+- [Lesson 11a - ASKING FOR DIRECTIONS](https://bako.blog/theme/theme11adirections.html)
+- [Lesson 11b - ASKING FOR DIRECTIONS (continued 2)](https://bako.blog/theme/theme11bdirections2.html)
+- [Lesson 11d - ASKING FOR DIRECTIONS (continued 3)](https://bako.blog/theme/theme11ddirections3.html)
+- [Lesson 12a - AT SCHOOL](https://bako.blog/theme/theme12aatschool.html)
+- [Lesson 12b - AT SCHOOL (continued)](https://bako.blog/theme/theme12batschool2.html)
+- [Lesson 13 - CHORES](https://bako.blog/theme/theme13chores.html)
+- [Lesson 14a - THE DAILY ROUTINE](https://bako.blog/theme/theme14athedailyroutine.html)
+- [Lesson 14b - THE DAILY ROUTINE (continued)](https://bako.blog/theme/theme14bthedailyroutine2.html)
+- [Lesson 15a - TRANSPORT](https://bako.blog/theme/theme15atransport.html)
+- [Lesson 15b - TRANSPORT (continued)](https://bako.blog/theme/theme15btransport2.html)
+- [Lesson 15d - TRANSPORT (continued 2)](https://bako.blog/theme/theme15dtransport3.html)
+- [Lesson 15e - TRANSPORT (continued 3)](https://bako.blog/theme/theme15etransport4.html)
+- [Lesson 16a - USEFUL PHRASES FOR EVERYDAY CONVERSATION](https://bako.blog/theme/theme16ausefulphrases.html)
+- [Lesson 16b - USEFUL PHRASES FOR EVERYDAY CONVERSATION (continued)](https://bako.blog/theme/theme16busefulphrases.html)

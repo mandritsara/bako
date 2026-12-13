@@ -1,3 +1,11 @@
+// Shared analytics, events and lesson extras (see /site.js)
+(function loadSiteJs() {
+  if (document.querySelector('script[src^="/site.js"]')) return;
+  var s = document.createElement("script");
+  s.src = "/site.js?v=1";
+  document.head.appendChild(s);
+})();
+
 // ------------------------------
 // Header + Footer (root-relative)
 // ------------------------------
@@ -71,7 +79,8 @@ function loadLessons() {
       if (!cat) return;
 
       // If lessons.json still has old github.io links, normalize them to root paths
-      const normalize = (url) => url.replace(/^https?:\/\/mandritsara\.github\.io\/bako\//, "/");
+      // (and absolute bako.blog links)
+      const normalize = (url) => url.replace(/^https?:\/\/(mandritsara\.github\.io\/bako|(www\.)?bako\.blog)\//i, "/");
 
       const el = (tag, cls, text) => {
         const e = document.createElement(tag);
@@ -125,9 +134,19 @@ function loadLessons() {
       };
 
       // ── Cards ──
-      const grid = el("div", "lesson-grid");
+      // Grammar is split into stages by lesson number; other tracks keep one grid
+      const STAGES = category === "Grammar Lessons"
+        ? [{ from: 1, to: 4 }, { from: 5, to: 10 }, { from: 11, to: Infinity }]
+        : [{ from: -Infinity, to: Infinity }];
+      const stageOf = (lesson) => {
+        const n = parseInt(lesson.num, 10);
+        return STAGES.findIndex(s => (isNaN(n) ? 0 : n) >= s.from && (isNaN(n) ? 0 : n) <= s.to);
+      };
+      const grids = STAGES.map(() => el("div", "lesson-grid"));
+      const kinds = [];   // per card: the badge to fill in once we know HTML vs PDF
 
       lessons.forEach(lesson => {
+        const grid = grids[Math.max(0, stageOf(lesson))];
         const first = lesson.parts[0];
         const multi = lesson.parts.length > 1;
         const done = lesson.parts.filter(seen).length;
@@ -156,6 +175,9 @@ function loadLessons() {
         body.appendChild(el("span", "lesson-label", multi ? "Lesson " + lesson.num : first.label));
         body.appendChild(link(first, "lesson-title", multi ? baseTitle(first.title) : first.title));
         if (!multi && first.extra) body.appendChild(el("span", "lesson-extra", first.extra));
+        const kind = el("span", "lesson-kind");
+        body.appendChild(kind);
+        kinds.push({ kind, parts: lesson.parts });
 
         if (multi) {
           // Same topic in every part → compact "Part A / Part B" buttons;
@@ -221,7 +243,14 @@ function loadLessons() {
       }
 
       box.appendChild(banner);
-      box.appendChild(grid);
+      if (STAGES.length === 1) box.appendChild(grids[0]);
+      else grids.forEach((g, i) => {
+        if (!g.children.length) return;
+        const nums = lessons.filter(l => stageOf(l) === i).map(l => parseInt(l.num, 10)).filter(n => !isNaN(n));
+        const h = el("h2", "lesson-stage", "Stage " + (i + 1) + ": Lessons " + Math.min(...nums) + "–" + Math.max(...nums));
+        box.appendChild(h);
+        box.appendChild(g);
+      });
 
       // Opening a lesson from here counts as progress (covers PDF-only lessons too)
       box.addEventListener("click", e => {
@@ -232,14 +261,22 @@ function loadLessons() {
         saveProgress(p);
       });
 
-      // Prefer HTML if present, otherwise PDF
-      parts.forEach(part => {
+      // Prefer HTML if present, otherwise PDF; then badge each card "Web page" or "PDF"
+      Promise.all(parts.map(part =>
         fetch(part.html, { method: "HEAD" })
           .then(res => {
+            part.pdfOnly = !res.ok;
             if (res.ok) part.links.forEach(a => { a.href = part.html; });
-            else part.links.forEach(a => a.appendChild(el("span", "lesson-pdf", "PDF")));
           })
-          .catch(() => {});
+          .catch(() => {})
+      )).then(() => {
+        kinds.forEach(({ kind, parts: ps }) => {
+          const pdf = ps.filter(p => p.pdfOnly).length;
+          kind.textContent = pdf === 0 ? "Web page" : pdf === ps.length ? "PDF" : "Web page + PDF";
+          kind.classList.add(pdf === ps.length ? "pdf" : "web");
+          // Mixed cards: also mark which parts are PDFs
+          if (pdf && pdf < ps.length) ps.filter(p => p.pdfOnly).forEach(p => p.links.forEach(a => a.appendChild(el("span", "lesson-pdf", "PDF"))));
+        });
       });
     })
     .catch(err => console.error("Error loading lessons:", err));

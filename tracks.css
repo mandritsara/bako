@@ -422,3 +422,44 @@ body.track.themes  { --track: #2e7d4f; --track-tint: #e5f3ea; }
   .track-heading h1 { font-size: 1.6rem; }
   .track-heading i { width: 52px; height: 52px; font-size: 1.5rem; }
 }
+
+/* Grammar stages (Lessons 1–4, 5–10, 11–16) */
+.lesson-stage {
+  max-width: 1100px;
+  margin: 2rem auto 0;
+  padding: 0 1.25rem;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #24302d;
+}
+
+.lesson-stage + .lesson-grid {
+  padding-top: 1rem;
+  padding-bottom: 0.5rem;
+}
+
+.lesson-stage + .lesson-grid:last-child {
+  padding-bottom: 4rem;
+}
+
+/* What the lesson opens: a web page or a PDF */
+.lesson-kind {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: 6px;
+  padding: 0 6px;
+  border-radius: 5px;
+  border: 1px solid #c9d3d0;
+  color: #66726f;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.lesson-kind:empty {
+  display: none;
+}
+
+.lesson-kind.pdf {
+  border-color: #a0522d;
+  color: #8f4424;
+}

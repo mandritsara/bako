@@ -1,3 +1,11 @@
+// Shared analytics, events and lesson extras (see /site.js)
+(function loadSiteJs() {
+  if (document.querySelector('script[src^="/site.js"]')) return;
+  var s = document.createElement("script");
+  s.src = "/site.js?v=1";
+  document.head.appendChild(s);
+})();
+
 // ------------------------------------------------------
 // Remember that this lesson was opened, for the progress
 // shown on the track page (same key format as script.js)
@@ -51,20 +59,3 @@ function loadHeaderFooter() {
   }
 }
 
-// ------------------------------------------------------
-// Google Analytics — injected here so every theme
-// lesson page automatically gets tracking, including
-// any future lessons added to this folder.
-// ------------------------------------------------------
-(function injectGA() {
-  if (window.__GA_INIT__) return;
-  window.__GA_INIT__ = true;
-  const s = document.createElement("script");
-  s.src = "https://www.googletagmanager.com/gtag/js?id=G-DG828TL4V1";
-  s.async = true;
-  document.head.appendChild(s);
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
-  gtag("js", new Date());
-  gtag("config", "G-DG828TL4V1");
-})();

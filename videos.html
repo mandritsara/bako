@@ -3,7 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Video Lessons</title>
+  <title>Video Lessons – Learning Malagasy with Bako</title>
+  <meta name="description" content="Short Malagasy and Tsimihety vocabulary videos with Bako: names and jobs, adjectives and introductions.">
+  <link rel="canonical" href="https://bako.blog/videos.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Learning Malagasy and Tsimihety with Bako">
+  <meta property="og:title" content="Video Lessons – Learning Malagasy with Bako">
+  <meta property="og:description" content="Short Malagasy and Tsimihety vocabulary videos with Bako: names and jobs, adjectives and introductions.">
+  <meta property="og:url" content="https://bako.blog/videos.html">
+  <meta property="og:image" content="https://bako.blog/images/bakoprofile.jpg">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Video Lessons – Learning Malagasy with Bako">
+  <meta name="twitter:description" content="Short Malagasy and Tsimihety vocabulary videos with Bako: names and jobs, adjectives and introductions.">
+  <meta name="twitter:image" content="https://bako.blog/images/bakoprofile.jpg">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-DG828TL4V1"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -54,6 +67,52 @@
       background: #000;
     }
 
+    /* Thumbnail first; the YouTube player loads only when someone presses play */
+    .video-facade {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      border: none;
+      background: #000;
+      cursor: pointer;
+    }
+
+    .video-facade img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.92;
+    }
+
+    .video-play {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 72px;
+      height: 72px;
+      margin: -36px 0 0 -36px;
+      border-radius: 50%;
+      background: rgba(143, 68, 36, 0.92);
+      color: #fff;
+      font-size: 1.6rem;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    }
+
+    .video-facade:hover .video-play,
+    .video-facade:focus-visible .video-play {
+      background: #a0522d;
+    }
+
+    @media (max-width: 576px) {
+      .video-card { padding: 0.9rem; border-radius: 12px; margin-bottom: 1.25rem; }
+      .video-card h2 { font-size: 1.15rem; }
+    }
+
     .video-wrapper iframe {
       position: absolute;
       top: 0; left: 0;
@@ -75,12 +134,10 @@
       <h2>Anarana sy Asa — Names &amp; Jobs</h2>
       <p>A vocabulary video introducing common job names in Malagasy and Tsimihety, with illustrated examples.</p>
       <div class="video-wrapper">
-        <iframe
-          src="https://www.youtube.com/embed/_sWN6f5AxE0?rel=0"
-          title="Malagasy Vocabulary – Names and Jobs"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen>
-        </iframe>
+        <button type="button" class="video-facade" data-video-id="_sWN6f5AxE0" data-video-title="Malagasy Vocabulary – Names and Jobs" aria-label="Play video: Malagasy Vocabulary – Names and Jobs">
+          <img src="https://i.ytimg.com/vi/_sWN6f5AxE0/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+          <span class="video-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </button>
       </div>
     </div>
 
@@ -89,12 +146,10 @@
       <h2>Adjectives</h2>
       <p>A vocabulary video introducing common adjectives in Malagasy and Tsimihety, with illustrated examples.</p>
       <div class="video-wrapper">
-        <iframe
-          src="https://www.youtube.com/embed/lQQQcRrDAt0?rel=0"
-          title="Malagasy Vocabulary – Adjectives"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen>
-        </iframe>
+        <button type="button" class="video-facade" data-video-id="lQQQcRrDAt0" data-video-title="Malagasy Vocabulary – Adjectives" aria-label="Play video: Malagasy Vocabulary – Adjectives">
+          <img src="https://i.ytimg.com/vi/lQQQcRrDAt0/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+          <span class="video-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </button>
       </div>
     </div>
 
@@ -103,12 +158,10 @@
       <h2>Introductions</h2>
       <p>A vocabulary video introducing common phrases for introductions in Malagasy and Tsimihety, with illustrated examples.</p>
       <div class="video-wrapper">
-        <iframe
-          src="https://www.youtube.com/embed/9GQNjAeduak?rel=0"
-          title="Malagasy Vocabulary – Introductions"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen>
-        </iframe>
+        <button type="button" class="video-facade" data-video-id="9GQNjAeduak" data-video-title="Malagasy Vocabulary – Introductions" aria-label="Play video: Malagasy Vocabulary – Introductions">
+          <img src="https://i.ytimg.com/vi/9GQNjAeduak/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+          <span class="video-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        </button>
       </div>
     </div>
 
@@ -117,6 +170,20 @@
   </main>
 
   <div id="footer"></div>
-  <script src="/script.js?v=7" defer></script>
+  <script>
+    // Swap the thumbnail for the YouTube player when it is pressed
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest(".video-facade");
+      if (!b) return;
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.videoId + "?rel=0&autoplay=1&playsinline=1";
+      f.title = b.dataset.videoTitle;
+      f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      f.allowFullscreen = true;
+      b.replaceWith(f);
+    });
+  </script>
+  <script src="https://kit.fontawesome.com/6179a34789.js" crossorigin="anonymous"></script>
+  <script src="/script.js?v=9" defer></script>
 </body>
 </html>

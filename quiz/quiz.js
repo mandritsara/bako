@@ -1,3 +1,11 @@
+// Shared analytics, events and lesson extras (see /site.js)
+(function loadSiteJs() {
+  if (document.querySelector('script[src^="/site.js"]')) return;
+  var s = document.createElement("script");
+  s.src = "/site.js?v=1";
+  document.head.appendChild(s);
+})();
+
 document.addEventListener("DOMContentLoaded", function () {
   function loadHeaderFooter() {
     const header = document.getElementById("header");
