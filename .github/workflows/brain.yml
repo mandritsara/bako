@@ -1,0 +1,45 @@
+# Rebuilds the lesson part of bako-brain.txt (the Tsimihety tutor's knowledge base) whenever
+# lessons are pushed to main, and commits it if it changed. Only the block between the
+# AUTO-GENERATED markers is rewritten; the hand-written part is kept as it is.
+# (A commit made with GITHUB_TOKEN does not start this workflow again.)
+name: Rebuild tutor brain
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "grammar/**.html"
+      - "theme/**.html"
+      - "introduction/**.html"
+      - "lessons.json"
+      - "scripts/build-brain.mjs"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: brain
+  cancel-in-progress: false
+
+jobs:
+  brain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rebuild bako-brain.txt from the lessons
+        run: node scripts/build-brain.mjs
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet bako-brain.txt; then
+            echo "bako-brain.txt is up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add bako-brain.txt
+          git commit -m "Rebuild tutor brain from lessons"
+          git push

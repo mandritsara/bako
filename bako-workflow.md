@@ -168,7 +168,7 @@ Both use three learning modes: **Guided / Practice / Immersion**.
 
 **API key security:** The Gemini API key is stored as an encrypted secret in a Cloudflare Worker (`bako-gemini-proxy` at ceejay77.workers.dev). The Worker accepts requests only from authorised origins. Never put API keys in the GitHub repo — public repos are scanned automatically.
 
-**Updating the Tsimihety knowledge base:** Edit `bako-brain.txt` in the repo root. The chatbot fetches it fresh at runtime, so no HTML changes are needed.
+**Updating the Tsimihety knowledge base:** `bako-brain.txt` in the repo root has two parts. The hand-written part (core rules, key differences, lesson index) is edited by hand as before. The part between `<!-- AUTO-GENERATED FROM LESSONS: START -->` and `END` is rebuilt from the lesson pages by `scripts/build-brain.mjs` on every push to main (GitHub Action `.github/workflows/brain.yml`); don't edit it by hand. To rebuild locally: `node scripts/build-brain.mjs`. The chatbot fetches the file fresh at runtime, so no HTML changes are needed.
 
 ---
 
